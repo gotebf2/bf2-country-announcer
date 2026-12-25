@@ -1,0 +1,2 @@
+import pais
+pais.init()
